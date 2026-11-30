@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 228" width="1000" height="228" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif">
+<rect width="1000" height="228" rx="16" fill="#ffffff" stroke="#e5e5e5"/>
+<text x="24" y="42" font-size="22" font-weight="700" fill="#191919">TurkMedSTT nasıl çalışır?</text>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#9c9c9c"/></marker></defs>
+<rect x="20" y="70" width="171" height="122" rx="12" fill="#eaf2fd" stroke="#257de0" stroke-width="1.5"/>
+<circle cx="42" cy="94" r="12" fill="#257de0"/><text x="42" y="99" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">1</text>
+<text x="62" y="99" font-size="15" font-weight="700" fill="#191919">Ses topla</text>
+<text x="34" y="128" font-size="13" fill="#555555">Common Voice, ISSAI,</text>
+<text x="34" y="145" font-size="13" fill="#555555">OpenSLR + 3.236</text>
+<text x="34" y="162" font-size="13" fill="#555555">sentetik tıbbi kayıt</text>
+<line x1="193" y1="131" x2="214" y2="131" stroke="#9c9c9c" stroke-width="2" marker-end="url(#a)"/>
+<rect x="217" y="70" width="171" height="122" rx="12" fill="#eaf2fd" stroke="#257de0" stroke-width="1.5"/>
+<circle cx="239" cy="94" r="12" fill="#257de0"/><text x="239" y="99" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">2</text>
+<text x="259" y="99" font-size="15" font-weight="700" fill="#191919">Türkçe öğren</text>
+<text x="231" y="128" font-size="13" fill="#555555">M1: genel Türkçeyle</text>
+<text x="231" y="145" font-size="13" fill="#555555">LoRA ince ayarlı</text>
+<text x="231" y="162" font-size="13" fill="#555555">Whisper Large V3</text>
+<line x1="390" y1="131" x2="411" y2="131" stroke="#9c9c9c" stroke-width="2" marker-end="url(#a)"/>
+<rect x="414" y="70" width="171" height="122" rx="12" fill="#eaf2fd" stroke="#257de0" stroke-width="1.5"/>
+<circle cx="436" cy="94" r="12" fill="#257de0"/><text x="436" y="99" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">3</text>
+<text x="456" y="99" font-size="15" font-weight="700" fill="#191919">Tıbbı öğren</text>
+<text x="428" y="128" font-size="13" fill="#555555">M2: tıbbi konuşmayla</text>
+<text x="428" y="145" font-size="13" fill="#555555">ikinci LoRA aşaması</text>
+<line x1="588" y1="131" x2="609" y2="131" stroke="#9c9c9c" stroke-width="2" marker-end="url(#a)"/>
+<rect x="612" y="70" width="171" height="122" rx="12" fill="#eaf2fd" stroke="#257de0" stroke-width="1.5"/>
+<circle cx="634" cy="94" r="12" fill="#257de0"/><text x="634" y="99" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">4</text>
+<text x="654" y="99" font-size="15" font-weight="700" fill="#191919">Adil test</text>
+<text x="626" y="128" font-size="13" fill="#555555">20 modellik</text>
+<text x="626" y="145" font-size="13" fill="#555555">karşılaştırma ve 516</text>
+<text x="626" y="162" font-size="13" fill="#555555">gerçek tıbbi kayıt</text>
+<line x1="785" y1="131" x2="806" y2="131" stroke="#9c9c9c" stroke-width="2" marker-end="url(#a)"/>
+<rect x="809" y="70" width="171" height="122" rx="12" fill="#fff1ea" stroke="#f47230" stroke-width="1.5"/>
+<circle cx="831" cy="94" r="12" fill="#f47230"/><text x="831" y="99" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">5</text>
+<text x="851" y="99" font-size="15" font-weight="700" fill="#191919">Okunur metin</text>
+<text x="823" y="128" font-size="13" fill="#555555">büyük harf, noktalama</text>
+<text x="823" y="145" font-size="13" fill="#555555">ve güvenli kelime</text>
+<text x="823" y="162" font-size="13" fill="#555555">düzeltmeleri</text>
+</svg>
