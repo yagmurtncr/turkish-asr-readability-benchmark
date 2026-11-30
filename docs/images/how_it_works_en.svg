@@ -7,31 +7,33 @@
 <text x="62" y="99" font-size="15" font-weight="700" fill="#191919">Collect speech</text>
 <text x="34" y="128" font-size="13" fill="#555555">Common Voice, ISSAI,</text>
 <text x="34" y="145" font-size="13" fill="#555555">OpenSLR + 3,236</text>
-<text x="34" y="162" font-size="13" fill="#555555">synthetic medical clips</text>
+<text x="34" y="162" font-size="13" fill="#555555">synthetic medical</text>
+<text x="34" y="179" font-size="13" fill="#555555">clips</text>
 <line x1="193" y1="131" x2="214" y2="131" stroke="#9c9c9c" stroke-width="2" marker-end="url(#a)"/>
 <rect x="217" y="70" width="171" height="122" rx="12" fill="#eaf2fd" stroke="#257de0" stroke-width="1.5"/>
 <circle cx="239" cy="94" r="12" fill="#257de0"/><text x="239" y="99" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">2</text>
 <text x="259" y="99" font-size="15" font-weight="700" fill="#191919">Learn Turkish</text>
 <text x="231" y="128" font-size="13" fill="#555555">M1: Whisper Large V3</text>
-<text x="231" y="145" font-size="13" fill="#555555">fine-tuned with LoRA on</text>
-<text x="231" y="162" font-size="13" fill="#555555">general Turkish</text>
+<text x="231" y="145" font-size="13" fill="#555555">fine-tuned with LoRA</text>
+<text x="231" y="162" font-size="13" fill="#555555">on general Turkish</text>
 <line x1="390" y1="131" x2="411" y2="131" stroke="#9c9c9c" stroke-width="2" marker-end="url(#a)"/>
 <rect x="414" y="70" width="171" height="122" rx="12" fill="#eaf2fd" stroke="#257de0" stroke-width="1.5"/>
 <circle cx="436" cy="94" r="12" fill="#257de0"/><text x="436" y="99" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">3</text>
 <text x="456" y="99" font-size="15" font-weight="700" fill="#191919">Learn medicine</text>
-<text x="428" y="128" font-size="13" fill="#555555">M2: a second LoRA stage</text>
-<text x="428" y="145" font-size="13" fill="#555555">with medical speech</text>
+<text x="428" y="128" font-size="13" fill="#555555">M2: a second LoRA</text>
+<text x="428" y="145" font-size="13" fill="#555555">stage with medical</text>
+<text x="428" y="162" font-size="13" fill="#555555">speech</text>
 <line x1="588" y1="131" x2="609" y2="131" stroke="#9c9c9c" stroke-width="2" marker-end="url(#a)"/>
 <rect x="612" y="70" width="171" height="122" rx="12" fill="#eaf2fd" stroke="#257de0" stroke-width="1.5"/>
 <circle cx="634" cy="94" r="12" fill="#257de0"/><text x="634" y="99" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">4</text>
 <text x="654" y="99" font-size="15" font-weight="700" fill="#191919">Test fairly</text>
-<text x="626" y="128" font-size="13" fill="#555555">20-model benchmark and</text>
-<text x="626" y="145" font-size="13" fill="#555555">516 real medical</text>
+<text x="626" y="128" font-size="13" fill="#555555">20-model benchmark</text>
+<text x="626" y="145" font-size="13" fill="#555555">and 516 real medical</text>
 <text x="626" y="162" font-size="13" fill="#555555">recordings</text>
 <line x1="785" y1="131" x2="806" y2="131" stroke="#9c9c9c" stroke-width="2" marker-end="url(#a)"/>
 <rect x="809" y="70" width="171" height="122" rx="12" fill="#fff1ea" stroke="#f47230" stroke-width="1.5"/>
 <circle cx="831" cy="94" r="12" fill="#f47230"/><text x="831" y="99" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">5</text>
 <text x="851" y="99" font-size="15" font-weight="700" fill="#191919">Readable text</text>
-<text x="823" y="128" font-size="13" fill="#555555">casing, punctuation and</text>
-<text x="823" y="145" font-size="13" fill="#555555">safe word fixes</text>
+<text x="823" y="128" font-size="13" fill="#555555">casing, punctuation</text>
+<text x="823" y="145" font-size="13" fill="#555555">and safe word fixes</text>
 </svg>
