@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 362" width="1000" height="362" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif">
+<rect width="1000" height="362" rx="16" fill="#ffffff" stroke="#e5e5e5"/>
+<text x="24" y="40" font-size="20" font-weight="700" fill="#191919">Doğru yakalanan tıbbi terimler</text>
+<text x="24" y="66" font-size="14" fill="#666666">Gerçek konuşma, 516 zor terim kaydı, 3 konuşmacı · yüksek olan daha iyi</text>
+<text x="272" y="113" font-size="14" fill="#191919" text-anchor="end">Konuşmacı 1 · temel Whisper (M0)</text>
+<rect x="284" y="98" width="419.4" height="24" rx="4" fill="#9c9c9c"/>
+<text x="711.4" y="115" font-size="14" fill="#191919">%67,0</text>
+<text x="272" y="153" font-size="14" fill="#191919" text-anchor="end" font-weight="700">Konuşmacı 1 · TurkMedSTT (M2)</text>
+<rect x="284" y="138" width="460.1" height="24" rx="4" fill="#257de0"/>
+<text x="752.1" y="155" font-size="14" fill="#191919" font-weight="700">%73,5</text>
+<text x="272" y="193" font-size="14" fill="#191919" text-anchor="end">Konuşmacı 2 · temel Whisper (M0)</text>
+<rect x="284" y="178" width="469.5" height="24" rx="4" fill="#9c9c9c"/>
+<text x="761.5" y="195" font-size="14" fill="#191919">%75,0</text>
+<text x="272" y="233" font-size="14" fill="#191919" text-anchor="end" font-weight="700">Konuşmacı 2 · TurkMedSTT (M2)</text>
+<rect x="284" y="218" width="523.3" height="24" rx="4" fill="#257de0"/>
+<text x="815.3" y="235" font-size="14" fill="#191919" font-weight="700">%83,6</text>
+<text x="272" y="273" font-size="14" fill="#191919" text-anchor="end">Konuşmacı 3 · temel Whisper (M0)</text>
+<rect x="284" y="258" width="422.6" height="24" rx="4" fill="#9c9c9c"/>
+<text x="714.6" y="275" font-size="14" fill="#191919">%67,5</text>
+<text x="272" y="313" font-size="14" fill="#191919" text-anchor="end" font-weight="700">Konuşmacı 3 · TurkMedSTT (M2)</text>
+<rect x="284" y="298" width="469.5" height="24" rx="4" fill="#257de0"/>
+<text x="761.5" y="315" font-size="14" fill="#191919" font-weight="700">%75,0</text>
+<line x1="284" y1="92" x2="284" y2="332" stroke="#cccccc"/>
+</svg>
