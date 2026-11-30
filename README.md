@@ -1,4 +1,4 @@
-# TurkMedSTT
+# TurkMedSTT: Turkish speech-to-text that knows medical words
 
 <p>
   <img src="https://github.com/yagmurtncr/turkmedstt/actions/workflows/ci.yml/badge.svg" alt="CI" />
@@ -12,6 +12,19 @@
 > models fine-tuned with LoRA, a 20-model benchmark under a shared evaluation protocol,
 > an AcoSemantic semantic-preservation metric, and an ASR readability post-processor.
 
+**English** · [Türkçe](README.tr.md)
+
+## What is this?
+
+When a doctor dictates a note in Turkish, general speech recognition models often mishear drug names and medical terms. TurkMedSTT teaches OpenAI's Whisper Large V3 Turkish first, then medicine, and checks the result on real recorded speech:
+
+- **More accurate Turkish:** about **35% fewer word errors** than the base model on everyday Turkish.
+- **More medical terms caught:** on 516 real recordings full of hard medical terms, the medical model catches **6.5 to 8.6 points more** of them for every speaker.
+- **Readable output:** a small post-processor adds capitals and punctuation and fixes confident mistakes.
+- **Open:** models, data, a demo and a leaderboard are on [Hugging Face](https://huggingface.co/turkmedstt).
+
+![How TurkMedSTT works](docs/images/how_it_works_en.svg)
+
 TurkMedSTT is a graduation project that studies Turkish automatic speech recognition
 across both general and medical domains. It develops two Whisper Large V3–based models,
 compares 20 open ASR models under a shared evaluation protocol, and — beyond word/character
@@ -19,6 +32,9 @@ error rates — applies an **AcoSemantic** evaluation that measures semantic and
 preservation of ASR output.
 
 ## Pipeline
+
+<details>
+<summary>Technical pipeline</summary>
 
 ```mermaid
 flowchart TB
@@ -48,6 +64,8 @@ flowchart TB
     M --> E
     E --> P
 ```
+
+</details>
 
 <details>
 <summary>Detailed system architecture (Turkish)</summary>
@@ -91,6 +109,8 @@ and **58.6% CER**. M2 preserved these general-language gains.
 <sub>Independent general Turkish test set, n = 320 real clips. Lower is better.</sub>
 
 ![General Turkish WER and CER for M0, M1 and M2](docs/figures/fig_general_turkish_clean.png)
+
+![Medical terms caught correctly](docs/images/medical_terms_en.svg)
 
 On a hard medical-term test of 516 real speech recordings (distinct from the training
 sentences), M2 produced lower WER than the base model for all three speakers. In the pooled
